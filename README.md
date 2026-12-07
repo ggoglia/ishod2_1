@@ -26,5 +26,31 @@ http://localhost:9000/#/treca
 
 
 
+6\.
+
+
+
+7\. npm install express cors
+
+
+
+8\. http://localhost:3000/korisnik
+
+
+
+{
+
+&#x20;   "ime": "Giovanni",
+
+&#x20;   "prezime": "Goglia"
+
+}
+
+
+
+rezultat:
+
+Rezultat: Giovanni Goglia
+
 
 
